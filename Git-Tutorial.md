@@ -38,6 +38,7 @@
   * `cd Frontend`
   * `npm install`
   * `npm install react-router-dom`
+  * `npm install react-icons --save`
      * if Skripts not allowed
           * `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
 ## How to run website
