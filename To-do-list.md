@@ -17,7 +17,7 @@
 ### Inspektions Seite
 - Inspektion Seite Schritte Modal
   - Kommentar und Löschen button rechts zentriert
-  - größeres Textfeld beim drücken von Kommentar button#
+  - größeres Textfeld beim drücken von Kommentar button
 - Bilder einfügen beim Inspektions Schritte
 - Neues Schritt einfügen feature soll entfernt werden(Button:Neue Inspektionen, Inspektion Schritte)
 - Requirement einfügen für Checklisten
