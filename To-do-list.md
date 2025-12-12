@@ -1,4 +1,5 @@
 # Bugs
+- Kommischen Punkt in der Mitte der Seiten ???
 - Neue Inspektionen anlegen modal
   - abbrechen button funktioniert nicht(erst nach refresh der Seite)
   - anlegen button funktionieren nicht(erst nach refresh der Seite)
@@ -21,6 +22,7 @@
 - Bilder einfügen beim Inspektions Schritte
 - Neues Schritt einfügen feature soll entfernt werden(Button:Neue Inspektionen, Inspektion Schritte)
 - Requirement einfügen für Checklisten
+
 # Farb Konzept
 ## noch zu erledigen
 - Checklisten Seite
@@ -28,6 +30,7 @@
 - Inspektions Seite
   - Checklisten Modal soll unter dem Titel dieselbe Unterstrich haben wie beim anderen Modalen
   - Status Button könnte vielleicht besser aussehen ? Icons ?
+  - Darkmodus Secondary Buttons sehen noch nicht klar genug aus.
 - Dashboard und Inspektionen Seite
   - Das Schwarze Taskbar sieht nicht gut aus
 
