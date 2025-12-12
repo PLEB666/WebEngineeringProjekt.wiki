@@ -22,4 +22,7 @@
 - Neues Schritt einfügen feature soll entfernt werden(Button:Neue Inspektionen, Inspektion Schritte)
 - Requirement einfügen für Checklisten
 - Auf jeder Seite soll das Scroll bar rechts nicht sichtbar sein(dynamisches Design konflikt)
-- Farben mit WCAG compliance ändern
+
+# Farben Konzept nachschauen
+- [sixtythirtyten Website](https://www.sixtythirtyten.co/generate/f4654cb1-5546-4488-a6ec-c4e2067299d6)
+  - Warm & Inviting
