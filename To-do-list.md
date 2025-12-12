@@ -1,5 +1,5 @@
 # Bugs
-- Kommischen Punkt in der Mitte der Seiten ???
+- Kommischen Punkt in der Mitte der Seiten ??? (gelöst --> War der Strich unter jeder Überschrift)
 - Neue Inspektionen anlegen modal
   - abbrechen button funktioniert nicht(erst nach refresh der Seite)
   - anlegen button funktionieren nicht(erst nach refresh der Seite)
