@@ -21,8 +21,17 @@
 - Bilder einfügen beim Inspektions Schritte
 - Neues Schritt einfügen feature soll entfernt werden(Button:Neue Inspektionen, Inspektion Schritte)
 - Requirement einfügen für Checklisten
-- Auf jeder Seite soll das Scroll bar rechts nicht sichtbar sein(dynamisches Design konflikt)
+# Farb Konzept
+## noch zu erledigen
+- Checklisten Seite
+  - Buttons beim öffnen der checkliste sehen anders als bei Inspektionen
+- Inspektions Seite
+  - Checklisten Modal soll unter dem Titel dieselbe Unterstrich haben wie beim anderen Modalen
+  - Status Button könnte vielleicht besser aussehen ? Icons ?
+- Dashboard und Inspektionen Seite
+  - Das Schwarze Taskbar sieht nicht gut aus
 
-# Farben Konzept nachschauen
+## Farben Konzept nachschauen
 - [sixtythirtyten Website](https://www.sixtythirtyten.co/generate/f4654cb1-5546-4488-a6ec-c4e2067299d6)
   - Warm & Inviting
+  - [Preview 3](https://www.sixtythirtyten.co/preview/3)
