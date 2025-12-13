@@ -3,21 +3,13 @@
 - (Eric) Handy Ansicht
 
 
-
 # Features zu implementieren
 ### Inspektions Seite
 - (Alex) Bilder einfügen beim Inspektions Schritte
 - (Alex) Requirement einfügen für Checklisten
 
-# (Alex)Farben Konzept
-## noch zu erledigen
-### Checklisten Seite
-  - Buttons in Modal sehen anders als bei Inspektionen
-### Inspektions Seite
-  - Status Button könnte vielleicht besser aussehen ? Icons ?
-  - DARKMODUS Löschen Button hat einem lilanen border(außer Checklisten Seite)
 
-## Farben Konzept nachschauen
+# Farben Konzept nachschauen
 - [sixtythirtyten Website](https://www.sixtythirtyten.co/generate/f4654cb1-5546-4488-a6ec-c4e2067299d6)
   - Warm & Inviting
   - [Preview 3](https://www.sixtythirtyten.co/preview/3)
