@@ -3,7 +3,7 @@
 - (Eric) Handy Ansicht
 
 ### Checklisten Seite
-- Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese nicht Checkliste nicht gelöscht werden.
+- Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese bearbeitet werden
 
 
 
@@ -12,6 +12,7 @@
 - (Alex) Bilder einfügen beim Inspektions Schritte
 - (Alex) Requirement einfügen für Checklisten
 - (Jan) Inspektionsschritte Modal drücken auf Kommentar soll den auf machen und auch schliessen
+- (Jan) Sobald eine Checkliste zu einem Inspektion zugewiesen ist soll einem alert beim Löschen kommen
 
 ### Checklisten Seite
 - Man sollte nicht 2 Listen haben mit derselben Name
