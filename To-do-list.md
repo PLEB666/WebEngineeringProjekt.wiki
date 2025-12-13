@@ -1,30 +1,17 @@
 # Bugs
-- Kommischen Punkt in der Mitte der Seiten ??? (gelöst --> War der Strich unter jeder Überschrift)
-- Neue Inspektionen anlegen modal
-  - abbrechen button funktioniert nicht(erst nach refresh der Seite)
-  - anlegen button funktionieren nicht(erst nach refresh der Seite)
-- Beim ändern der Checkliste ist der Anlage Name weg
-- Man kann keine Inspektionen löschen
-- Inspektionsschritte
-  - löschen funktioniert nicht
-
 ### Checklisten Seite
-- Neue Checkliste modal
-  - löschen button zu jeder Zeile rechts einfügen
-  - speicher button funktioniert nicht
-- Checklisten löschen funktioniert nicht
+- Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese Checkliste nicht bearbeitet oder gelöscht werden.
 
 # Neue Features
 ### Inspektions Seite
-- Inspektion Seite Schritte Modal
-  - Kommentar und Löschen button rechts zentriert
-  - größeres Textfeld beim drücken von Kommentar button
 - Bilder einfügen beim Inspektions Schritte
-- Neues Schritt einfügen feature soll entfernt werden(Button:Neue Inspektionen, Inspektion Schritte)
 - Requirement einfügen für Checklisten
 
-# Farb Konzept
-## noch zu erledigen
+### Checklisten Seite
+- Man sollte nicht 2 Listen haben mit derselben Name
+
+# Farben Konzept
+### noch zu erledigen
 - Checklisten Seite
   - Buttons beim öffnen der checkliste sehen anders als bei Inspektionen
 - Inspektions Seite
