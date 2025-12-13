@@ -20,12 +20,12 @@
 
 
 # Farben Konzept
-### noch zu erledigen
+## noch zu erledigen
 ### Checklisten Seite
   - Buttons in Modal sehen anders als bei Inspektionen
 ### Inspektions Seite
   - Status Button könnte vielleicht besser aussehen ? Icons ?
-  - Darkmodus Löschen Button hat einem lilanen border(außer Checklisten Seite)
+  - DARKMODUS Löschen Button hat einem lilanen border(außer Checklisten Seite)
 -
 
 ## Farben Konzept nachschauen
