@@ -1,4 +1,4 @@
-# Bugs
+# Bugs (Jan)
 ### Inspektion Seite
 - Man kann keine Kommentare beim Inspektionsschritte einfügen(erst nach dem man das Status ändert)
 - Handy Ansicht
