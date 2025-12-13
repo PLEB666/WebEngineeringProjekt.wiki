@@ -10,8 +10,8 @@
 
 # Features zu implementieren
 ### Inspektions Seite
-- Bilder einfügen beim Inspektions Schritte
-- Requirement einfügen für Checklisten
+- (Alex)Bilder einfügen beim Inspektions Schritte
+- (Alex)Requirement einfügen für Checklisten
 - Inspektionsschritte Modal drücken auf Kommentar soll den auf machen und auch schliessen
 
 ### Checklisten Seite
@@ -19,7 +19,7 @@
 
 
 
-# Farben Konzept
+# (Alex)Farben Konzept
 ## noch zu erledigen
 ### Checklisten Seite
   - Buttons in Modal sehen anders als bei Inspektionen
