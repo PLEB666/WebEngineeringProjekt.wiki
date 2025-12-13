@@ -9,10 +9,6 @@
 - (Alex) Bilder einfügen beim Inspektions Schritte
 - (Alex) Requirement einfügen für Checklisten
 
-### Checklisten Seite
-- (Eric) Man sollte nicht 2 Listen haben mit derselben Name
-
-
 # (Alex)Farben Konzept
 ## noch zu erledigen
 ### Checklisten Seite
