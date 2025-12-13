@@ -10,6 +10,9 @@
 - (Alex) Requirement einfügen für Checklisten
 - (Alex) Neue Navigationsbar design
 
+### Reports Page
+- PDF Export überarbeiten (Tabelle mit durchgeführten Schritten anzeigen)
+
 # Farben Konzept nachschauen
 - [sixtythirtyten Website](https://www.sixtythirtyten.co/generate/f4654cb1-5546-4488-a6ec-c4e2067299d6)
   - Warm & Inviting
