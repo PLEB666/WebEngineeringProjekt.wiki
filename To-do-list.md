@@ -1,6 +1,5 @@
 # Bugs 
 ### Inspektion Seite
-- (Jan) Man kann keine Kommentare beim Inspektionsschritte einfügen(erst nach dem man das Status ändert)
 - (Eric) Handy Ansicht
 
 ### Checklisten Seite
