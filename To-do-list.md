@@ -1,7 +1,7 @@
 # Bugs 
 ### Inspektion Seite
 - (Jan) Man kann keine Kommentare beim Inspektionsschritte einfügen(erst nach dem man das Status ändert)
-- Handy Ansicht
+- (Eric) Handy Ansicht
 
 ### Checklisten Seite
 - Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese Checkliste gelöscht werden.
