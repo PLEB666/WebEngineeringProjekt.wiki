@@ -7,7 +7,7 @@
 ### Inspektions Seite
 - (Alex) Bilder einfügen beim Inspektions Schritte
 - (Alex) Requirement einfügen für Checklisten
-
+- (Alex) Neue Navigationsbar design
 
 # Farben Konzept nachschauen
 - [sixtythirtyten Website](https://www.sixtythirtyten.co/generate/f4654cb1-5546-4488-a6ec-c4e2067299d6)
