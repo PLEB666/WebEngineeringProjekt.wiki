@@ -15,7 +15,7 @@
 - (Jan) Sobald eine Checkliste zu einem Inspektion zugewiesen ist soll einem alert beim Löschen kommen
 
 ### Checklisten Seite
-- Man sollte nicht 2 Listen haben mit derselben Name
+- (Eric) Man sollte nicht 2 Listen haben mit derselben Name
 
 
 
