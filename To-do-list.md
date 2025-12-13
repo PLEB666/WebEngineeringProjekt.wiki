@@ -3,6 +3,8 @@
 - (Eric) Handy Ansicht
 - Beim drücken auf dem Status werden die Inspektionsschritte angezeigt
 
+### Checklisten Seite
+- Bearbeiten eines Checkliste während die zugewiesen ist, funktioniert nicht(soll es einem Feature sein oder Bug ?Alex)
 
 # Features zu implementieren
 ### Inspektions Seite
