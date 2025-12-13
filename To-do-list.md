@@ -26,7 +26,6 @@
 ### Inspektions Seite
   - Status Button könnte vielleicht besser aussehen ? Icons ?
   - DARKMODUS Löschen Button hat einem lilanen border(außer Checklisten Seite)
--
 
 ## Farben Konzept nachschauen
 - [sixtythirtyten Website](https://www.sixtythirtyten.co/generate/f4654cb1-5546-4488-a6ec-c4e2067299d6)
