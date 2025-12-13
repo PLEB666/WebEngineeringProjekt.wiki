@@ -1,6 +1,7 @@
 # Bugs 
 ### Inspektion Seite
 - (Eric) Handy Ansicht
+- Beim drücken auf dem Status werden die Inspektionsschritte angezeigt
 
 
 # Features zu implementieren
