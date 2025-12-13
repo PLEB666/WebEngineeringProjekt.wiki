@@ -3,7 +3,7 @@
 - (Eric) Handy Ansicht
 
 ### Checklisten Seite
-- Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese Checkliste gelöscht werden.
+- Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese Checkliste nicht gelöscht werden.
 
 
 
