@@ -10,7 +10,6 @@
 ### Inspektions Seite
 - (Alex) Bilder einfügen beim Inspektions Schritte
 - (Alex) Requirement einfügen für Checklisten
-- (Alex) Neue Navigationsbar design
 
 ### Reports Page
 - PDF Export überarbeiten (Tabelle mit durchgeführten Schritten anzeigen)
