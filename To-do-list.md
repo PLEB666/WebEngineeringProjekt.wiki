@@ -5,13 +5,18 @@
 ### Checklisten Seite
 - Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese Checkliste gelöscht werden.
 
+
+
 # Features zu implementieren
 ### Inspektions Seite
 - Bilder einfügen beim Inspektions Schritte
 - Requirement einfügen für Checklisten
+- Inspektionsschritte Modal drücken auf Kommentar soll den auf machen und auch schliessen
 
 ### Checklisten Seite
 - Man sollte nicht 2 Listen haben mit derselben Name
+
+
 
 # Farben Konzept
 ### noch zu erledigen
