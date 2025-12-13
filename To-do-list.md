@@ -5,7 +5,7 @@
 ### Checklisten Seite
 - Sobald diese Checkliste zu einer Inspektion zugewiesen ist, kann diese Checkliste gelöscht werden.
 
-# Neue Features
+# Features zu implementieren
 ### Inspektions Seite
 - Bilder einfügen beim Inspektions Schritte
 - Requirement einfügen für Checklisten
