@@ -1,6 +1,6 @@
-# Bugs (Jan)
+# Bugs 
 ### Inspektion Seite
-- Man kann keine Kommentare beim Inspektionsschritte einfügen(erst nach dem man das Status ändert)
+- (Jan) Man kann keine Kommentare beim Inspektionsschritte einfügen(erst nach dem man das Status ändert)
 - Handy Ansicht
 
 ### Checklisten Seite
@@ -10,9 +10,9 @@
 
 # Features zu implementieren
 ### Inspektions Seite
-- (Alex)Bilder einfügen beim Inspektions Schritte
-- (Alex)Requirement einfügen für Checklisten
-- Inspektionsschritte Modal drücken auf Kommentar soll den auf machen und auch schliessen
+- (Alex) Bilder einfügen beim Inspektions Schritte
+- (Alex) Requirement einfügen für Checklisten
+- (Jan) Inspektionsschritte Modal drücken auf Kommentar soll den auf machen und auch schliessen
 
 ### Checklisten Seite
 - Man sollte nicht 2 Listen haben mit derselben Name
