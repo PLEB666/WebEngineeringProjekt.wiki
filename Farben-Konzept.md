@@ -55,8 +55,17 @@
 ### How it looks:
 ![accent color look](<img width="328" height="82" alt="image" src="https://github.com/user-attachments/assets/9a8eb0fc-8146-4568-be62-812871480dc9" />)
 
+# Buttons
+![buttons look](<img width="564" height="323" alt="image" src="https://github.com/user-attachments/assets/c2e21e80-e6a6-4ae6-bc6e-74dbcee24cb3" />)
 
+# Form Elements
+![form elements look](<img width="562" height="271" alt="image" src="https://github.com/user-attachments/assets/9070d2a1-9a3d-4a8e-9bb8-2b3db7bebaa3" />)
 
+# Notifications 
+![notification looks](<img width="565" height="341" alt="image" src="https://github.com/user-attachments/assets/1c1c6e26-bb84-4094-af75-b9c2aef7a69e" />)
+
+# Example Website
+![example website](<img width="940" height="1207" alt="image" src="https://github.com/user-attachments/assets/94b0f2ef-7b47-43d5-addb-38396acf6ef3" />)
 
 
 
