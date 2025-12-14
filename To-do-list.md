@@ -5,7 +5,7 @@
 - Bilder hochladen funktioniert nicht
 
 ### Checklisten Seite
-- Farben in Dunkelmodus sehen nicht nach unseren Farbkonzept
+- (Alex) Farben in Dunkelmodus sehen nicht nach unseren Farbkonzept
 
 
 ### Berichte Seite
