@@ -6,7 +6,7 @@
 - (Alex) Nach dem man eine andere Checkliste zu einer Inspektion zuweist kann man beim Inspektionsschritte das dropdownmenu nicht aufmachen(erst nach änder der Inspektionsschritt Status)
 
 ### Checklisten Seite
-- (Alex) Farben in Dunkelmodus sehen nicht nach unseren Farbkonzept
+- Checkliste ALERT wenn die zugewiesen ist und bearbeitet werden soll(im moments gibt es beim löschen)
 
 
 ### Berichte Seite
