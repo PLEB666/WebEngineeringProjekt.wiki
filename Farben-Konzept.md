@@ -6,4 +6,6 @@
 
 
 # Haupt Farben
-![60 30 10 Farben](<img width="493" height="82" alt="image" src="https://github.com/user-attachments/assets/ce586b18-36f8-4013-a640-9d47f9bdcb14" />)
+![60 30 10 Farben](
+<img width="493" height="82" alt="image" src="https://github.com/user-attachments/assets/af8b4265-f840-4a1c-b79a-7e0604b27a5a" />
+)
