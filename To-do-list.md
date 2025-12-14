@@ -1,6 +1,5 @@
 # Bugs 
 ### Inspektion Seite
-- Nach dem man eine andere Checkliste zu einer Inspektion zuweist kann man beim Inspektionsschritte das dropdownmenu nicht aufmachen(erst nach änder der Inspektionsschritt Status)
 
 
 ### Berichte Seite
