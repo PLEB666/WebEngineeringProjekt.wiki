@@ -4,9 +4,15 @@
 - Inspektionsschritte Modal: nach speichern eines Kommentars werden wird das Status der Schritt verändert und beim ändern der Status wird der Kommentar gelöscht
 - Bilder hochladen funktioniert nicht
 
+### Checklisten Seite
+- Farben in Dunkelmodus sehen nicht nach unseren Farbkonzept
+
+
 ### Berichte Seite
 - Anforderungen und Kommentare werden nicht angezeigt 
 - Formatierung der PDf lässt die Seite überlaufen
+
+
 
 # Features zu implementieren
 
