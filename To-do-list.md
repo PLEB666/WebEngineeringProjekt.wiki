@@ -3,6 +3,7 @@
 - (Eric) Handy Ansicht
 - Inspektionsschritte Modal: nach speichern eines Kommentars werden wird das Status der Schritt verändert und beim ändern der Status wird der Kommentar gelöscht
 - Bilder hochladen funktioniert nicht
+- Nach dem man eine andere Checkliste zu einer Inspektion zuweist kann man beim Inspektionsschritte das dropdownmenu nicht aufmachen(erst nach änder der Inspektionsschritt Status)
 
 ### Checklisten Seite
 - (Alex) Farben in Dunkelmodus sehen nicht nach unseren Farbkonzept
